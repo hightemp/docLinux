@@ -497,6 +497,9 @@
       - [mysqld_multi: как запустить несколько экземпляров MySQL](/articles/mysqld_multi_instances.md)
       - [Можно ли ограничить ресурсы MySQL, такие как память и процессор, на пользователя?](/articles/mysql_user_resource_limits.md)
       - [Оптимизация настроек Mysql с помощью Mysqltuner](/articles/mysql_optimization_with_mysqltuner.md)
+- Red Hat System Administrator's Guide (RHEL 7)
+  - [Глава 2. Настройка системной локали и клавиатуры](/articles/rh_ch02_system_locale_and_keyboard_configuration.md)
+
 ---
 [LVM](/tags/lvm.md)
 [root](/tags/root.md)

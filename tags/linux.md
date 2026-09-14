@@ -187,3 +187,4 @@
 * [The Linux System Administrator's Guide (TLDP)](/articles/the_linux_system_administrators_guide.md)
 * [The Linux Kernel Module Programming Guide (TLDP, 2.6)](/articles/the_linux_kernel_module_programming_guide.md)
 * [Introduction to Linux — A Hands on Guide (TLDP)](/articles/introduction_to_linux_a_hands_on_guide.md)
+* [Глава 2. Настройка системной локали и клавиатуры (Red Hat SA Guide)](/articles/rh_ch02_system_locale_and_keyboard_configuration.md)
