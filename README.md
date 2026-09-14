@@ -499,6 +499,7 @@
       - [Оптимизация настроек Mysql с помощью Mysqltuner](/articles/mysql_optimization_with_mysqltuner.md)
 - Red Hat System Administrator's Guide (RHEL 7)
   - [Глава 2. Настройка системной локали и клавиатуры](/articles/rh_ch02_system_locale_and_keyboard_configuration.md)
+  - [Глава 3. Настройка даты и времени](/articles/rh_ch03_configuring_the_date_and_time.md)
 
 ---
 [LVM](/tags/lvm.md)
